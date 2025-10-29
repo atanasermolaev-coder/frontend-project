@@ -1,0 +1,30 @@
+.success {
+  background: #f2f5ff;
+  padding: 170px 0;
+}
+
+.success__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.success__text {
+  max-width: 500px;
+}
+
+.success__title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1b1b1b;
+}
+
+.success__desc {
+  color: #555;
+  font-size: 18px;
+  line-height: 1.6;
+}

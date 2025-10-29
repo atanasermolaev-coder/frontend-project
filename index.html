@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tweakful – Single Service</title>
+    <link rel="icon" type="image/svg+xml" href="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+
+    <!-- Light / Dark themes (твои) -->
+    <style media="(prefers-color-scheme: light)">
+      @import url("./src/styles/colors/light.css");
+    </style>
+    <style media="(prefers-color-scheme: dark)">
+      @import url("./src/styles/colors/dark.css");
+    </style>
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+      <div class="container header__container">
+        <!-- Inline SVG логотип, чтобы всегда был -->
+        <a class="header__logo" href="#" aria-label="Tweakful">
+          <svg width="115" height="28" viewBox="0 0 230 56" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block">
+            <rect rx="8" width="56" height="56" fill="#4B63F6"/>
+            <path d="M18 28h20" stroke="white" stroke-width="4" stroke-linecap="round"/>
+            <path d="M28 18v20" stroke="white" stroke-width="4" stroke-linecap="round"/>
+            <text x="68" y="38" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial" font-size="26" font-weight="700" fill="#1B1B1B">Tweakful</text>
+          </svg>
+        </a>
+        <nav class="header__nav">
+          <a class="header__link" href="#">Home</a>
+          <a class="header__link" href="#">Services</a>
+          <a class="header__link" href="#">About</a>
+          <a class="header__link" href="#">Contact</a>
+        </nav>
+        <button class="header__button">Get Started</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ================= HERO (как в шаблоне) ================= -->
+      <section class="service">
+        <div class="container service__container">
+          <div class="service__content">
+            <h1 class="service__title">Web Design & Development</h1>
+            <p class="service__text">
+              We create fast, visually appealing websites that grow your brand and drive results.
+            </p>
+            <button class="service__button">Get a quote</button>
+          </div>
+          <div class="service__image">
+            <img
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80"
+              alt="Team collaborating on design"
+              width="520"
+              height="360"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= STATS / BENEFITS (фиолетовый баннер) ================= -->
+      <section class="benefits">
+        <div class="container">
+          <h2 class="benefits__title">Some count that matters</h2>
+          <div class="benefits__list">
+            <div class="benefits__item">
+              <span class="benefits__number">250+</span>
+              <span class="benefits__text">Projects</span>
+            </div>
+            <div class="benefits__item">
+              <span class="benefits__number">180+</span>
+              <span class="benefits__text">Happy Clients</span>
+            </div>
+            <div class="benefits__item">
+              <span class="benefits__number">10+</span>
+              <span class="benefits__text">Years Experience</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT / CONTENT (картинка справа) ================= -->
+      <section class="content">
+        <div class="container content__container">
+          <div class="content__text">
+            <h2 class="content__title">Design that works for your business</h2>
+            <p class="content__desc">
+              Every project we create is tailored to the needs of your company and its audience.
+              We combine modern design trends, strong UX, and high performance to deliver websites
+              that make an impact.
+            </p>
+            <button class="service__button">Learn more</button>
+          </div>
+          <div class="content__image">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80"
+              alt="Modern workspace"
+              width="520"
+              height="360"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TEAM / LEADERSHIP (3 карточки) ================= -->
+      <section class="team">
+        <div class="container team__container">
+          <h2 class="team__title">Meet our leadership</h2>
+          <div class="team__grid">
+            <div class="team__card">
+              <img
+                src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=520&q=80"
+                alt="Jane Cooper"
+              />
+              <div class="team__name">Jane Cooper</div>
+              <div class="team__role">CEO</div>
+            </div>
+            <div class="team__card">
+              <img
+                src="https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=520&q=80"
+                alt="Cody Fisher"
+              />
+              <div class="team__name">Cody Fisher</div>
+              <div class="team__role">CTO</div>
+            </div>
+            <div class="team__card">
+              <img
+                src="https://images.unsplash.com/photo-1529665253569-6d01c0eaf7b6?auto=format&fit=crop&w=520&q=80"
+                alt="Kristin Watson"
+              />
+              <div class="team__name">Kristin Watson</div>
+              <div class="team__role">Lead Designer</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SUCCESS STORY (картинка слева, текст справа) ================= -->
+      <section class="success">
+        <div class="container success__container">
+          <div class="success__image">
+            <img
+              src="https://elements-resized.envatousercontent.com/elements-video-cover-images/files/d51c9c43-3508-4e10-ae49-878701795183/inline_image_preview.jpg?w=1600&cf_fit=cover&q=85&format=auto&s=86796e1607cb9547449159eb8b07b81f817faabd8d2c7b226be18dd80a57c2f3"
+              alt="Analytics dashboard"
+              width="520"
+              height="360"
+            />
+          </div>
+          <div class="success__text">
+            <h2 class="success__title">A success story that speaks for itself</h2>
+            <p class="success__desc">
+              We helped an e-commerce brand increase their conversion rate by 60% and cut loading
+              times in half by rebuilding their storefront with modern technologies and clean
+              design.
+            </p>
+            <button class="service__button">Read case study</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HOW IT WORKS (3 шага с иконками) ================= -->
+      <section class="works">
+        <div class="container">
+          <h2 class="works__title">How it works</h2>
+          <div class="works__list">
+            <div class="works__item">
+              <div class="works__icon" aria-hidden="true">
+                <!-- круглая иконка (inline), чтобы не пропала -->
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="32" fill="#F2F5FF"/>
+                  <path d="M20 36l8-8 6 6 10-10" stroke="#4B63F6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="works__item-title">Research & Planning</div>
+            </div>
+            <div class="works__item">
+              <div class="works__icon" aria-hidden="true">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="32" fill="#F2F5FF"/>
+                  <rect x="18" y="22" width="28" height="20" rx="4" stroke="#4B63F6" stroke-width="3" fill="none"/>
+                  <path d="M22 26h8M22 32h20M22 38h12" stroke="#4B63F6" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="works__item-title">Design & Development</div>
+            </div>
+            <div class="works__item">
+              <div class="works__icon" aria-hidden="true">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="32" fill="#F2F5FF"/>
+                  <path d="M20 34h24M24 30l-4 4 4 4" stroke="#4B63F6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="works__item-title">Launch & Support</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FINAL CTA ================= -->
+      <section class="cta">
+        <div class="container cta__container">
+          <h2 class="cta__title">Ready to start your project?</h2>
+          <p class="cta__text">
+            Let’s build something amazing together. Get in touch with our team today.
+          </p>
+          <button class="cta__button">Book a meeting</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER (широкий) ================= -->
+    <footer class="footer">
+      <div class="container footer__container">
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="#" class="footer__link">About</a>
+          <a href="#" class="footer__link">Careers</a>
+          <a href="#" class="footer__link">Blog</a>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <a href="#" class="footer__link">Web Design</a>
+          <a href="#" class="footer__link">Development</a>
+          <a href="#" class="footer__link">Branding</a>
+        </div>
+        <div class="footer__col">
+          <h4>Support</h4>
+          <a href="#" class="footer__link">Contact</a>
+          <a href="#" class="footer__link">Help Center</a>
+          <a href="#" class="footer__link">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2025 Tweakful. All rights reserved.</div>
+    </footer>
+
+    <!-- твой входной модуль -->
+    <script type="module" src="/src/index.js"></script>
+  </body>
+</html>

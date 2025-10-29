@@ -1,0 +1,43 @@
+.team {
+  background: #ffffff;
+  padding: 100px 0;
+}
+
+.team__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.team__title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.team__grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.team__card {
+  text-align: center;
+}
+
+.team__card img {
+  border-radius: 12px;
+  width: 260px;
+  height: auto;
+  margin-bottom: 12px;
+}
+
+.team__name {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.team__role {
+  color: #555;
+  font-size: 15px;
+}

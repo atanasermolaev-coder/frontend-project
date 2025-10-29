@@ -1,0 +1,34 @@
+.benefits {
+  background: #4b63f6;
+  color: #fff;
+  text-align: center;
+  padding: 100px 0;
+}
+
+.benefits__title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.benefits__list {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+}
+
+.benefits__item {
+  text-align: center;
+}
+
+.benefits__number {
+  font-size: 48px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.benefits__text {
+  font-size: 18px;
+  font-weight: 500;
+}

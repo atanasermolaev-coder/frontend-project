@@ -1,0 +1,53 @@
+.service {
+  background: #f2f5ff;
+  padding: 170px 0;
+}
+
+.service__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.service__content {
+  max-width: 540px;
+}
+
+.service__title {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 24px;
+  color: #1b1b1b;
+}
+
+.service__text {
+  color: #555;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.service__button {
+  background: #4b63f6;
+  color: #fff;
+  padding: 16px 40px;
+  border-radius: 12px;
+  font-weight: 600;
+  border: none;
+}
+
+.service__button:hover {
+  background: #3f52d4;
+}
+
+.service__image img {
+  width: 520px;
+  max-width: 100%;
+  border-radius: 16px;
+  display: block;
+}

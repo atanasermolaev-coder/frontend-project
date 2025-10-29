@@ -1,0 +1,25 @@
+.content {
+  background: #fff;
+  padding: 100px 0;
+}
+
+.content__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.content__title {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.content__desc {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
